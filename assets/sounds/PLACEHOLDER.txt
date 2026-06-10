@@ -1,0 +1,1 @@
+Положите сюда: shoot.wav, hit.wav, destroy.wav, lose.wav, win.wav, bonus.wav. Без них игра работает без звука.
